@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)file:///C:/Users/admin/OneDrive/Desktop/skill%20swap/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skill Swap for Everyone</title>
+  <link rel="stylesheet" href="./Skill Swap for Everyone_files/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="form-container">
+      <!-- LOGIN FORM -->
+      <div class="form-box login-box">
+        <h2>Welcome Back 💫</h2>
+        <p class="subtitle">Log in and start sharing your skills!</p>
+        <form action="file:///C:/Users/admin/OneDrive/Desktop/skill%20swap/index.html#">
+          <div class="input-group">
+            <input type="text" required="">
+            <label>Username</label>
+          </div>
+          <div class="input-group">
+            <input type="password" required="">
+            <label>Password</label>
+          </div>
+          <button type="submit" class="btn">Login</button>
+          <p class="switch-text">Don’t have an account? 
+            <a href="file:///C:/Users/admin/OneDrive/Desktop/skill%20swap/index.html#" id="showSignUp">Sign Up</a>
+          </p>
+        </form>
+      </div>
+
+      <!-- SIGN UP FORM -->
+      <div class="form-box signup-box hidden">
+        <h2>Create Account 🌷</h2>
+        <p class="subtitle">Join the community of skill swappers!</p>
+        <form action="file:///C:/Users/admin/OneDrive/Desktop/skill%20swap/index.html#">
+          <div class="input-group">
+            <input type="text" required="">
+            <label>Username</label>
+          </div>
+          <div class="input-group">
+            <input type="email" required="">
+            <label>Email</label>
+          </div>
+          <div class="input-group">
+            <input type="password" required="">
+            <label>Password</label>
+          </div>
+          <button type="submit" class="btn">Sign Up</button>
+          <p class="switch-text">Already have an account? 
+            <a href="file:///C:/Users/admin/OneDrive/Desktop/skill%20swap/index.html#" id="showLogin">Login</a>
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <div class="side-decor">
+      <div class="circle"></div>
+      <div class="circle small"></div>
+      <h1>Skill Swap Hub</h1>
+      <p class="tagline">Trade knowledge. Grow together.</p>
+    </div>
+  </div>
+
+  <script>
+    const showSignUp = document.getElementById("showSignUp");
+    const showLogin = document.getElementById("showLogin");
+    const loginBox = document.querySelector(".login-box");
+    const signupBox = document.querySelector(".signup-box");
+
+    showSignUp.addEventListener("click", (e) => {
+      e.preventDefault();
+      loginBox.classList.add("hidden");
+      signupBox.classList.remove("hidden");
+    });
+
+    showLogin.addEventListener("click", (e) => {
+      e.preventDefault();
+      signupBox.classList.add("hidden");
+      loginBox.classList.remove("hidden");
+    });
+  </script>
+
+
+
+
+    
+    <div id="main-section" class="hidden">
+      <h2>Welcome, <span id="user-display"></span>!</h2>
+      <button class="logout" onclick="logout()">Logout</button>
+
+      <!-- SEARCH SECTION -->
+      <div class="search-area">
+        <input type="text" id="search-skill" placeholder="Search skills..." onkeyup="searchSkills()">
+      </div>
+
+      <div id="skills-list">
+        <h3>Available Skills</h3>
+        <ul id="skill-container">
+          <li>Cooking</li>
+          <li>Graphic Design</li>
+          <li>Photography</li>
+          <li>Video Editing</li>
+          <li>Web Development</li>
+          <li>Public Speaking</li>
+          <li>Music Production</li>
+        </ul>
+      </div>
+
+      <!-- VIDEO UPLOAD SECTION -->
+      <div class="video-section">
+        <h3>Upload a Video Tutorial</h3>
+        <input type="file" id="video-upload" accept="video/*" onchange="previewVideo(event)">
+        <video id="video-preview" controls="" class="hidden"></video>
+      </div>
+    </div>
+  
+
+  <script src="./Skill Swap for Everyone_files/script.js"></script>
+
+</body></html>
